@@ -1,0 +1,8 @@
+[dotenv@17.2.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.2.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Express server running on port 3000
+✅ Bot is ready! Logged in as bidfin#7508
+✅ Logged in as bidfin#7508!
+🔗 Bot is in 2 servers
+🔄 Registering slash commands...
+✅ Successfully registered application commands globally
